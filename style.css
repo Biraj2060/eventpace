@@ -45,9 +45,16 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
-  padding: 16px 28px;
+  gap: 22px;
+  padding: 18px 30px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
 }
 
 .brand {
@@ -61,26 +68,37 @@ a {
   object-fit: contain;
 }
 
+.brand-divider {
+  width: 1px;
+  height: 42px;
+  background: linear-gradient(transparent, rgba(255, 255, 255, 0.28), transparent);
+}
+
 .acem-brand img {
-  width: 88px;
-  height: 64px;
+  width: 132px;
+  height: 72px;
+  object-position: center;
 }
 
 .pace-brand {
-  padding: 4px;
-  border-radius: 4px;
-  background: #ffffff;
+  width: 58px;
+  height: 58px;
+  padding: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.95);
 }
 
 .pace-brand img {
-  width: 54px;
-  height: 54px;
+  width: 100%;
+  height: 100%;
 }
 
 .event-stamp {
   display: grid;
-  gap: 3px;
-  text-align: center;
+  gap: 5px;
+  flex: 0 0 auto;
+  text-align: right;
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
@@ -411,22 +429,39 @@ h2 {
   }
 
   .topbar {
+    gap: 12px;
     padding: 14px 16px;
   }
 
+  .brand-lockup {
+    gap: 10px;
+  }
+
+  .brand-divider {
+    height: 34px;
+  }
+
   .acem-brand img {
-    width: 68px;
+    width: 94px;
     height: 52px;
   }
 
+  .pace-brand {
+    width: 44px;
+    height: 44px;
+    padding: 4px;
+    border-radius: 7px;
+  }
+
   .pace-brand img {
-    width: 43px;
-    height: 43px;
+    width: 100%;
+    height: 100%;
   }
 
   .event-stamp span,
   .event-stamp strong {
-    font-size: 9px;
+    font-size: 8px;
+    letter-spacing: 0.06em;
   }
 
   .hero {
